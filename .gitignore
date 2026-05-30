@@ -1,0 +1,41 @@
+# =============================================================================
+# Root .gitignore  (monorepo — .git lives here)
+# Child gitignores: frontend/.gitignore  backend/.gitignore
+# =============================================================================
+
+# Secrets at repo root
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+*.swp
+*.swo
+*~
+.vscode/settings.json
+.vscode/launch.json
+
+# Docker overrides
+docker-compose.override.yml
+
+# Cursor / AI tooling
+.cursor/
+
+# Misc
+*.bak
+*.tmp
+*.orig
+tmp/
+temp/
+logs/

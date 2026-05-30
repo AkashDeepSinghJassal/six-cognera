@@ -1,0 +1,41 @@
+# =============================================================================
+# frontend/.gitignore  (child — root .git lives in starthack/)
+# =============================================================================
+
+# Next.js build output
+.next/
+out/
+build/
+
+# Dependencies
+node_modules/
+.npm
+.yarn/
+.pnp
+.pnp.*
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Vercel / Turbopack
+.vercel
+.turbo
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Testing
+/coverage
+
+# OS
+.DS_Store
+*.pem

@@ -1,0 +1,51 @@
+# =============================================================================
+# backend/.gitignore  (child — root .git lives in starthack/)
+# =============================================================================
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+.Python
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Distribution / packaging
+*.egg
+*.egg-info/
+dist/
+build/
+sdist/
+MANIFEST
+
+# Secrets & environment
+.env
+.env.local
+.env.*.local
+
+# Runtime data (SQLite, ChromaDB, blobs, BM25)
+data/
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Type checkers
+.mypy_cache/
+.ruff_cache/
+.pyright/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
